@@ -23,6 +23,9 @@ Thumbs.db
 [Dd]ebug*/
 *.lib
 *.sbr
+*.o
+*.dep
+*.htm
 obj/
 [Rr]elease*/
 _ReSharper*/

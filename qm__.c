@@ -16,9 +16,4 @@ extern safety_data_t safety_data_s;
 extern void function10(void)
 {
   a = safety_data_s.safety_angle;
-  
-  
-
-
-
 }

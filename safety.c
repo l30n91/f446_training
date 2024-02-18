@@ -8,7 +8,7 @@ typedef  struct safety_data{
 
 
 
-#define SAFETY_DATA_P  ( (safety_data_t*)0x18000000)
+#define SAFETY_DATA_P  ( (safety_data_t*)0x2001c000)
 
  safety_data_t safety_data_s;
  safety_data_t* safety_data_p;
