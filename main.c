@@ -3,12 +3,6 @@
 #include <stdbool.h>>
 
 
-static uint8_t systick_seconds = 0;
-static int16_t time_diff;
-
-
-
-
 
 int main(void)
 {
@@ -16,6 +10,7 @@ int main(void)
    
   function();
 	function10();
+	while(1);
 	return 0;
 
 

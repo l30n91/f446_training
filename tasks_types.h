@@ -5,6 +5,7 @@
 #define TASK2_PERIOD (2u)
 #define TASK_NUM     (2u)
 #define PADDING_BIT  (0u)
+
 extern void task1(void);
 extern void task2(void);
 

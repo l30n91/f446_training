@@ -392,21 +392,6 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>tasks</GroupName>
-          <Files>
-            <File>
-              <FileName>tasks_types.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\tasks_types.h</FilePath>
-            </File>
-            <File>
-              <FileName>tasks.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\tasks.c</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
           <GroupName>safety</GroupName>
           <Files>
             <File>

@@ -19,13 +19,13 @@ Thumbs.db
 *.cache
 *.ilk
 *.log
+*.o
+*.dep
+*.htm
 [Bb]in
 [Dd]ebug*/
 *.lib
 *.sbr
-*.o
-*.dep
-*.htm
 obj/
 [Rr]elease*/
 _ReSharper*/

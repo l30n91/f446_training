@@ -1,6 +1,5 @@
 --cpu=Cortex-M4.fp.sp
 ".\objects\main.o"
-".\objects\tasks.o"
 ".\objects\safety.o"
 ".\objects\qm__.o"
 ".\objects\startup_stm32f446xx.o"
