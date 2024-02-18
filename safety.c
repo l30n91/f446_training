@@ -20,11 +20,12 @@ typedef  struct safety_data{
 
 extern  void function(void)
 {
-   
+   int b=0;
    safety_data_p = &safety_data_s;
    safety_data_s.safety_angle=20;
    safety_data_p->safety_angle=20;
    SAFETY_DATA_P->safety_angle=10;
+	 b=a;
 }
  
 

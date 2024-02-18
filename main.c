@@ -7,9 +7,11 @@
 int main(void)
 {
      
-   
-  function();
-	function10();
+  
+	function();
+	function10(); 
+  
+	
 	while(1);
 	return 0;
 

@@ -404,6 +404,11 @@
               <FileType>1</FileType>
               <FilePath>.\qm__.c</FilePath>
             </File>
+            <File>
+              <FileName>safety2.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\safety2.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
