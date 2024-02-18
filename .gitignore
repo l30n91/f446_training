@@ -5,6 +5,10 @@ Thumbs.db
 *.obj
 *.exe
 *.pdb
+*.o
+*.dep
+*.htm
+*.bl91
 *.user
 *.aps
 *.pch
@@ -19,9 +23,6 @@ Thumbs.db
 *.cache
 *.ilk
 *.log
-*.o
-*.dep
-*.htm
 [Bb]in
 [Dd]ebug*/
 *.lib
