@@ -409,6 +409,11 @@
               <FileType>1</FileType>
               <FilePath>.\safety2.c</FilePath>
             </File>
+            <File>
+              <FileName>types.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\types.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

@@ -22,46 +22,12 @@ Dialog DLL:      TCM.DLL V1.56.1.0
  
 <h2>Project:</h2>
 C:\Users\bl91\Desktop\f446_training\FF46_training\interrupt_scheduler.uvprojx
-Project File Date:  02/18/2024
+Project File Date:  02/21/2024
 
 <h2>Output:</h2>
 *** Using Compiler 'V6.18', folder: 'C:\Keil_v5\ARM\ARMCLANG\Bin'
 Build target 'Target 1'
-safety.c(10): warning: no previous extern declaration for non-static variable 'function_p' [-Wmissing-variable-declarations]
-void (*function_p)(void) =  &function;
-       ^
-safety.c(10): note: declare 'static' if the variable is not intended to be used outside of this translation unit
-void (*function_p)(void) =  &function;
-^
-safety.c(27): warning: mixing declarations and code is a C99 extension [-Wdeclaration-after-statement]
-   uint16_t* safety_data_p2 = (uint16_t*) &safety_data_s;
-             ^
-safety.c(25): warning: variable 'b' set but not used [-Wunused-but-set-variable]
-   int b=0;
-       ^
-safety.c(15): warning: no previous extern declaration for non-static variable 'safety_data_s' [-Wmissing-variable-declarations]
- safety_data_t  safety_data_s;
-                ^
-safety.c(15): note: declare 'static' if the variable is not intended to be used outside of this translation unit
- safety_data_t  safety_data_s;
- ^
-safety.c(16): warning: no previous extern declaration for non-static variable 'safety_data_p' [-Wmissing-variable-declarations]
- safety_data_t* safety_data_p;
-                ^
-safety.c(16): note: declare 'static' if the variable is not intended to be used outside of this translation unit
- safety_data_t* safety_data_p;
- ^
-safety.c(17): warning: no previous extern declaration for non-static variable 'a' [-Wmissing-variable-declarations]
- int a;
-     ^
-safety.c(17): note: declare 'static' if the variable is not intended to be used outside of this translation unit
- int a;
- ^
-6 warnings generated.
-compiling safety.c...
-linking...
-Program Size: Code=480 RO-data=468 RW-data=0 ZI-data=1648  
-".\Objects\interrupt_scheduler.axf" - 0 Error(s), 6 Warning(s).
+".\Objects\interrupt_scheduler.axf" - 0 Error(s), 0 Warning(s).
 
 <h2>Software Packages used:</h2>
 
@@ -87,12 +53,12 @@ Package Vendor: Keil
    * Component: ARM::CMSIS:CORE:6.0.0
 
    * Component: Keil::Device:Startup:2.6.3
-      Source file:   MDK/Device/Source/ARM/STM32F446xx_OPT.s
-      Include file:  Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
       Source file:   MDK/Device/Source/ARM/STM32F4xx_OTP.s
+      Include file:  Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+      Source file:   MDK/Device/Source/ARM/STM32F446xx_OPT.s
       Source file:   Drivers/CMSIS/Device/ST/STM32F4xx/Source/Templates/arm/startup_stm32f446xx.s
       Source file:   Drivers/CMSIS/Device/ST/STM32F4xx/Source/Templates/system_stm32f4xx.c
-Build Time Elapsed:  00:00:01
+Build Time Elapsed:  00:00:00
 </pre>
 </body>
 </html>

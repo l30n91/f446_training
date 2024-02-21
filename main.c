@@ -1,12 +1,12 @@
 #include "stm32f4xx.h"
-#include "tasks_types.h"
 #include <stdbool.h>>
 
-
+extern void function(void);
+extern void function10(void);
 
 int main(void)
 {
-     
+  
   
 	function();
 	function10(); 

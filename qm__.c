@@ -1,22 +1,16 @@
 #include "stm32f4xx.h"
-
-
-typedef  struct safety_data{
-	uint16_t safety_angle:16;
-	uint16_t safety_speed:16;
-}safety_data_t;
-
-
-/* By extern declaration i'm saying that this structure has been declared in another code part
-in particulary case it has been declared in safety.c*/
-extern safety_data_t safety_data_s;
-extern int a;
+#include "types.h"                   /* here i have the type safety_data_t*/
 void function10(void);
 
+extern safety_data_t safety_data_s; /*i'm saying the structure is declared elsewhere, in safety.c it is precisely declared*/
 
- 
 
-extern void function10(void)
+
+
+
+
+  void function10(void)
 {
-  a = safety_data_s.safety_angle;
+  int a;	
+	a=safety_data_s.safety_angle;
 }
