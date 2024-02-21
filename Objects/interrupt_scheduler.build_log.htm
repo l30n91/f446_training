@@ -27,7 +27,23 @@ Project File Date:  02/21/2024
 <h2>Output:</h2>
 *** Using Compiler 'V6.18', folder: 'C:\Keil_v5\ARM\ARMCLANG\Bin'
 Build target 'Target 1'
-".\Objects\interrupt_scheduler.axf" - 0 Error(s), 0 Warning(s).
+main.c(2): warning: extra tokens at end of #include directive [-Wextra-tokens]
+#include <stdbool.h>>
+                    ^
+main.c(9): warning: // comments are not allowed in this language [-Wcomment]
+typedef void(*pointer_to_function_type)(void);     //i'm  not giving it the name of the pointer but the name of the type qith typedef 
+                                                   ^
+main.c(27): warning: 'return' will never be executed [-Wunreachable-code-return]
+        return 0;
+               ^
+main.c(11): warning: unused variable 'func_p' [-Wunused-variable]
+static pointer_to_function_type func_p = &function1;
+                                ^
+4 warnings generated.
+compiling main.c...
+linking...
+Program Size: Code=480 RO-data=484 RW-data=12 ZI-data=1640  
+".\Objects\interrupt_scheduler.axf" - 0 Error(s), 4 Warning(s).
 
 <h2>Software Packages used:</h2>
 
@@ -58,7 +74,7 @@ Package Vendor: Keil
       Source file:   MDK/Device/Source/ARM/STM32F446xx_OPT.s
       Source file:   Drivers/CMSIS/Device/ST/STM32F4xx/Source/Templates/arm/startup_stm32f446xx.s
       Source file:   Drivers/CMSIS/Device/ST/STM32F4xx/Source/Templates/system_stm32f4xx.c
-Build Time Elapsed:  00:00:00
+Build Time Elapsed:  00:00:01
 </pre>
 </body>
 </html>
