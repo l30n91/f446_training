@@ -2,3 +2,4 @@
 
 
 extern int a;
+extern void (*function_p)(void);
