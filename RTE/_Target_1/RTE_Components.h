@@ -3,7 +3,7 @@
  * Auto generated Run-Time-Environment Configuration File
  *      *** Do not modify ! ***
  *
- * Project: 'interrupt_scheduler' 
+ * Project: 'f446_training' 
  * Target:  'Target 1' 
  */
 
