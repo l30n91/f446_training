@@ -29,10 +29,3 @@ void MemWrite(Data_t* p_bytes)
 
 }
 
-void function()
-{;}
-
-	
-void function3()
-{;}
-	
