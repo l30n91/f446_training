@@ -414,6 +414,21 @@
               <FileType>5</FileType>
               <FilePath>.\types.h</FilePath>
             </File>
+            <File>
+              <FileName>usart_type.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\usart_type.h</FilePath>
+            </File>
+            <File>
+              <FileName>usart.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\usart.h</FilePath>
+            </File>
+            <File>
+              <FileName>usart.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\usart.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
