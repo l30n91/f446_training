@@ -395,21 +395,6 @@
           <GroupName>safety</GroupName>
           <Files>
             <File>
-              <FileName>safety.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\safety.c</FilePath>
-            </File>
-            <File>
-              <FileName>qm__.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\qm__.c</FilePath>
-            </File>
-            <File>
-              <FileName>safety2.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\safety2.c</FilePath>
-            </File>
-            <File>
               <FileName>types.h</FileName>
               <FileType>5</FileType>
               <FilePath>.\types.h</FilePath>
