@@ -23,7 +23,7 @@ void delayMs(int);
 int main (void) {
     __disable_irq();                /* global disable IRQs */
 
-    RCC->AHB1ENR |=  1;     /* enable GPIOA clock */
+    RCC->AHB1ENR |=  1;             /* enable GPIOA clock */
     GPIOA->MODER &= ~0x00000C00;    /* clear pin mode */
     GPIOA->MODER |=  0x00000400;    /* set pin to output mode */
 
@@ -39,12 +39,12 @@ int main (void) {
 
 
 
-void USART2_IRQHandler(void) {
+void USART2_IRQHandler(void){
     char c;
-
-    if (USART2->SR & 0x0020) {
-        c = USART2->DR;             /* Read a character from USART2 */
-        LED_blink(c);               /* blink the LED */
+      
+  if (USART2->SR & 0x0020){
+        c = USART2->DR;            /* Read a character from USART2 */
+        LED_blink(c);              /* blink the LED */
     }
 }
 
@@ -61,7 +61,7 @@ void LED_blink(int value) {
     delayMs(800);
 }
 
-void delayMs(int n) {
+void delayMs(int n){
     int i;
     for (; n > 0; n--)
         for (i = 0; i < 2000; i++) ;
