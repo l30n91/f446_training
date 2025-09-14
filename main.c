@@ -20,6 +20,12 @@ void delayMs(int);
 /*----------------------------------------------------------------------------
   MAIN function
  *----------------------------------------------------------------------------*/
+
+
+extern uint8_t String_Length(uint8_t*);
+extern uint8_t Palyndrome(uint8_t* , uint8_t);
+static uint8_t s_length;
+static uint8_t Pal;
 int main (void) {
     //__disable_irq();                /* global disable IRQs */
 
@@ -32,16 +38,23 @@ int main (void) {
     //USART2->CR1 |= 0x0020;          /* enable Rx interrupt */    
     //NVIC_EnableIRQ(USART2_IRQn);    /* enable interrupt in NVIC */
      uint8_t c='c';
-     char string_[]= "ciao ";
+     char string_[]= "anna ";
      uint8_t* p_string=(uint8_t*)string_;
+     
      while(*p_string !=' ')
      {
-       while(!(USART2->SR & USART_SR_TXE));
+       while(!(USART2->SR & USART_SR_TXE)); /* wait until TX is enabled*/
        
        USART2->DR= *p_string;
        
        p_string ++;       
      }
+     
+     
+     s_length=String_Length((uint8_t*)string_);
+     Pal=Palyndrome((uint8_t*)string_,s_length);
+     
+     
      while(1) { }
 
 }
@@ -53,6 +66,7 @@ void USART2_IRQHandler(void){
    if(USART2->SR &  USART_SR_TXE)
    c = USART2->DR;            
     
+   
 }
 
 
