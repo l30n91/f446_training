@@ -26,6 +26,21 @@ extern uint8_t String_Length(uint8_t*);
 extern uint8_t Palyndrome(uint8_t* , uint8_t);
 static uint8_t s_length;
 static uint8_t Pal;
+
+static union U{
+ struct {
+ uint8_t field0;
+ uint8_t field1;
+ }fields;
+ uint8_t union_array[2];
+}Union_;
+
+
+
+
+
+
+
 int main (void) {
     //__disable_irq();                /* global disable IRQs */
 
@@ -54,6 +69,8 @@ int main (void) {
      s_length=String_Length((uint8_t*)string_);
      Pal=Palyndrome((uint8_t*)string_,s_length);
      
+     Union_.fields.field0=1;
+     Union_.fields.field1=20;
      
      while(1) { }
 
