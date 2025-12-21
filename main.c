@@ -26,6 +26,7 @@ extern uint8_t String_Length(uint8_t*);
 extern uint8_t Palyndrome(uint8_t* , uint8_t);
 static uint8_t s_length;
 static uint8_t Pal;
+extern GpioConfig(GPIO_TypeDef*);
 
 static union U{
  struct {
@@ -72,7 +73,20 @@ int main (void) {
      Union_.fields.field0=1;
      Union_.fields.field1=20;
      
-     while(1) { }
+     uint8_t a=5;
+     uint8_t *pointer= &a;
+     //*pointer++;
+     *(pointer)++;
+     GpioConfig(GPIOA);
+     uint8_t k1 = 0b01101001;
+     uint8_t k2 = 0b00000000;
+     k2|=k1>>7&1;
+     k2|=k1>>5&2;
+     k2|=k1>>3&4;
+     k2|=k1>>1&8;
+     
+     
+      while(1) { }
 
 }
 
