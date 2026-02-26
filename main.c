@@ -38,6 +38,24 @@ static union U{
 
 
 
+typedef union
+{
+  uint8_t  CanDataArray[8];
+  struct {
+    uint8_t data0;
+    uint8_t data1;
+    uint8_t data2;
+    uint8_t data3;
+    uint8_t data4;
+    uint8_t data5;
+    uint8_t data6;
+    uint8_t data7;
+  }CanData2;
+}CanFrame_t;
+
+void InitCanStruct(void);
+void bitRevFunc(CanFrame_t*, uint8_t);
+
 
 
 
@@ -48,10 +66,24 @@ int main (void) {
     RCC->AHB1ENR |=  1;             /* enable GPIOA clock */
     GPIOA->MODER &= ~0x00000C00;    /* clear pin mode */
     GPIOA->MODER |=  0x00000400;    /* set pin to output mode */
-
-    USART2_init();                  /* initialize USART2 */
+    CanFrame_t CanFrame;
     
-    //USART2->CR1 |= 0x0020;          /* enable Rx interrupt */    
+    
+  
+    CanFrame.CanData2.data0=10;
+    CanFrame.CanData2.data1=10;
+    CanFrame.CanData2.data2=10;
+    CanFrame.CanData2.data3=10;
+    CanFrame.CanData2.data4=10;
+    CanFrame.CanData2.data5=10;
+    CanFrame.CanData2.data6=10;
+    CanFrame.CanData2.data7=10;
+    uint8_t* data_p = &CanFrame.CanData2.data0;
+    CanFrame_t* CanFrame_p=&CanFrame;
+    bitRevFunc(CanFrame_p,0);
+    
+    USART2_init();                  /* initialize USART2 */
+     //USART2->CR1 |= 0x0020;          /* enable Rx interrupt */    
     //NVIC_EnableIRQ(USART2_IRQn);    /* enable interrupt in NVIC */
      uint8_t c='c';
      char string_[]= "anna ";
@@ -76,8 +108,8 @@ int main (void) {
      uint8_t a=5;
      uint8_t *pointer= &a;
      //*pointer++;
-     *(pointer)++;
-     GpioConfig(GPIOA);
+     //*(pointer)++;
+     //GpioConfig(GPIOA);
      uint8_t k1 = 0b01101001;
      uint8_t k2 = 0b00000000;
      k2|=k1>>7&1;
@@ -101,4 +133,20 @@ void USART2_IRQHandler(void){
 }
 
 
+void InitCanStruct(void)
+{
 
+}
+
+
+
+void bitRevFunc(CanFrame_t* canframe_p, uint8_t frameIndex)
+{
+  uint8_t* CanPayLoad_p = (uint8_t*)(&canframe_p->CanData2);
+  uint8_t tmp_var=0;
+  tmp_var |= ((CanPayLoad_p[frameIndex] >>7)<<0);
+  tmp_var |= ((CanPayLoad_p[frameIndex] >>6)<<1);
+  tmp_var |= ((CanPayLoad_p[frameIndex] >>5)<<2);
+  tmp_var |= ((CanPayLoad_p[frameIndex] >>4)<<3);
+
+}
